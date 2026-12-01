@@ -32,7 +32,7 @@ contact me.
 | 9 March 2027     | Tuesday 16:00 + drinks | [Nadja Rutsch](https://nadjarutsch.github.io/)                                                               |
 | 24 March 2027    | Wednesday 11:00        | TBD                                                                                                          |
 | 6 April 2027     | Tuesday 16:00 + drinks | [Lukas Trottner](https://lukastrottner.github.io/)                                                           |
-| 21 April 2027    | Wednesday 11:00        | TBD                                                                                                          |
+| 21 April 2027    | Wednesday 11:00        | [Doranne Thomassen](https://scholar.google.com/citations?user=XiFi7akAAAAJ&hl=en)                            |
 | 11 May 2027      | Tuesday 16:00 + drinks | TBD                                                                                                          |
 | 26 May 2027      | Wednesday 11:00        | TBD                                                                                                          |
 | 16 June 2027     | Wednesday 11:00        | TBD                                                                                                          |
