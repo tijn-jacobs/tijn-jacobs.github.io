@@ -29,9 +29,9 @@ contact me.
 | 13 January 2027  | Wednesday 11:00        | [Werner Brannath](https://www.uni-bremen.de/en/data-science-center/research/members/prof-dr-werner-brannath) |
 | 9 February 2027  | Tuesday 16:00 + drinks | [Aafko Boonstra](https://research.vu.nl/en/persons/aafko-boonstra/)                                          |
 | 24 February 2027 | Wednesday 11:00        | [Juan Juan Cai](https://juanjuancai.com/)                                                                    |
-| 9 March 2027     | Tuesday 16:00 + drinks | [Lukas Trottner](https://lukastrottner.github.io/)                                                           |
+| 9 March 2027     | Tuesday 16:00 + drinks | [Nadja Rutsch](https://nadjarutsch.github.io/)                                                               |
 | 24 March 2027    | Wednesday 11:00        | TBD                                                                                                          |
-| 6 April 2027     | Tuesday 16:00 + drinks | [Nadja Rutsch](https://nadjarutsch.github.io/)                                                               |
+| 6 April 2027     | Tuesday 16:00 + drinks | [Lukas Trottner](https://lukastrottner.github.io/)                                                           |
 | 21 April 2027    | Wednesday 11:00        | TBD                                                                                                          |
 | 11 May 2027      | Tuesday 16:00 + drinks | TBD                                                                                                          |
 | 26 May 2027      | Wednesday 11:00        | TBD                                                                                                          |
