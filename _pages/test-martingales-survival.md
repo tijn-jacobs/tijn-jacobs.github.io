@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /test-martingales-survival/
-title: Test Martingales for Right-Censored Data
+title: Test martingales for right-censored data
 nav: false
 ---
 
