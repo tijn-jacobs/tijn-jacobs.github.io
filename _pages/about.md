@@ -30,8 +30,8 @@ I develop statistical methodology for causal inference, with a focus on survival
 
 **Research interests:**
 
-- Causal inference
 - Survival analysis
+- Causal inference
+- Anytime-valid inference
 - Bayesian nonparametric methods and tree ensembles
-- High-dimensional data
-- Data fusion and borrowing methods
+- Data fusion and borrowing methods for trials
