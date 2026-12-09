@@ -27,6 +27,6 @@ nav_order: 2
 
 ## Posters
 
-- **"Finite-Sample Valid Survival Tests under Continuous Monitoring via Doléans–Dade Exponentials."** NeurIPS Workshop: E-Values: From Statistics to ML, Paris, France. December 2026. Presented by Dante de Roos. [[code]](https://github.com/tijn-jacobs/NeurIPS_survival_test_evalue)
+- **"Finite-Sample Valid Survival Tests under Continuous Monitoring via Doléans–Dade Exponentials."** NeurIPS Workshop: E-Values: From Statistics to ML, Paris, France. December 2026. Presented by Dante de Roos. [[poster]](/assets/pdf/neurips-2026-poster.pdf) [[code]](https://github.com/tijn-jacobs/NeurIPS_survival_test_evalue)
 - **"A Nonparametric Bayesian Approach for High-Dimensional Causal Effect Estimation in Survival Analysis."** SAfJR. 2025.
 - **"A Nonparametric Bayesian Approach for High-Dimensional Causal Effect Estimation in Survival Analysis."** EuroCIM. 2025.

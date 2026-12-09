@@ -11,14 +11,9 @@ nav: false
 
 Dante E.M. de Roos and Tijn Jacobs
 
-- 📄 [Read the paper (PDF)](/assets/pdf/test-martingales-survival.pdf)
-- 💻 [Code on GitHub](https://github.com/tijn-jacobs/NeurIPS_survival_test_evalue)
+- 📄 [Read the paper on arXiv (arXiv:2612.12826)](https://arxiv.org/abs/2612.12826)
+- 💻 [Code on GitHub](https://github.com/tijn-jacobs/esurvival/)
 - 📦 [R package esurvival](https://tijn-jacobs.github.io/esurvival/)
-
-{% comment %} When the preprint is live, add to the list above (or replace the PDF line with):
-
-- 📄 [arXiv:XXXX.XXXXX](https://arxiv.org/abs/XXXX.XXXXX)
-  {% endcomment %}
 
 ### Abstract
 
