@@ -24,8 +24,6 @@ contact me.
 
 | Date             | Time                   | Speaker                                                                                                      |
 | :--------------- | :--------------------- | :----------------------------------------------------------------------------------------------------------- |
-| 8 December 2026  | Tuesday 16:00 + drinks | [Frank van der Meulen](https://fmeulen.github.io/)                                                           |
-| 16 December 2026 | Wednesday 11:00        | [Stéphanie van der Pas](https://www.stephanievanderpas.nl/)                                                  |
 | 13 January 2027  | Wednesday 11:00        | [Werner Brannath](https://www.uni-bremen.de/en/data-science-center/research/members/prof-dr-werner-brannath) |
 | 9 February 2027  | Tuesday 16:00 + drinks | [Aafko Boonstra](https://research.vu.nl/en/persons/aafko-boonstra/)                                          |
 | 24 February 2027 | Wednesday 11:00        | [Juan Juan Cai](https://juanjuancai.com/)                                                                    |
@@ -44,6 +42,8 @@ contact me.
 
 | Date              | Time                   | Speaker                                                                                    |
 | :---------------- | :--------------------- | :----------------------------------------------------------------------------------------- |
+| 16 December 2026  | Wednesday 11:00        | [Stéphanie van der Pas](https://www.stephanievanderpas.nl/)                                |
+| 8 December 2026   | Tuesday 16:00 + drinks | [Frank van der Meulen](https://fmeulen.github.io/)                                         |
 | 25 November 2026  | Wednesday 11:00        | [Jelle Goeman](https://www.universiteitleiden.nl/en/staffmembers/jelle-goeman)             |
 | 10 November 2026  | Tuesday 16:00 + drinks | [Dante de Roos](https://www.cwi.nl/en/people/dante-de-roos/)                               |
 | 21 October 2026   | Wednesday 11:00        | [Alexander Dürre](https://www.universiteitleiden.nl/en/staffmembers/alexander-durre#tab-1) |
